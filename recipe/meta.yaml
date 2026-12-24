@@ -3,7 +3,7 @@
 
 package:
   name: r-lidr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e5b534aadc3d30f419942f00136cd1b2c09f2ef8ffaea680c3c04af2702da900
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
